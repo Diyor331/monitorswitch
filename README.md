@@ -7,14 +7,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Diyor331/monitorswitch/releases/latest/download/MonitorSwitch.dmg">
+  <a href="https://github.com/Diyor331/monitorswitch/raw/main/dist/MonitorSwitch.dmg">
     <img src="https://img.shields.io/badge/Download-MonitorSwitch.dmg-2F81F7?style=for-the-badge&logo=apple&logoColor=white" alt="Download MonitorSwitch.dmg" height="42">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Diyor331/monitorswitch/releases/latest"><img src="https://img.shields.io/github/v/release/Diyor331/monitorswitch?label=version" alt="Latest release"></a>
-  <img src="https://img.shields.io/github/downloads/Diyor331/monitorswitch/total" alt="Downloads">
   <img src="https://img.shields.io/badge/macOS-13%2B-black?logo=apple" alt="macOS 13+">
   <img src="https://img.shields.io/badge/Apple%20Silicon-M1%E2%80%93M4-6E40C9" alt="Apple Silicon">
   <img src="https://img.shields.io/badge/Swift-SwiftUI-F05138?logo=swift&logoColor=white" alt="SwiftUI">
@@ -36,7 +34,7 @@
 
 ## Installation
 
-1. Download **[MonitorSwitch.dmg](https://github.com/Diyor331/monitorswitch/releases/latest/download/MonitorSwitch.dmg)**.
+1. Download **[MonitorSwitch.dmg](https://github.com/Diyor331/monitorswitch/raw/main/dist/MonitorSwitch.dmg)**.
 2. Open it and drag **Monitor Switch** to **Applications**.
 3. On first launch macOS will say it can't verify the developer. Go to **System Settings → Privacy & Security** and click **Open Anyway**. You only do this once.
 

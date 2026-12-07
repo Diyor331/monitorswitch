@@ -1,3 +1,4 @@
 build/
 *.dmg
+!dist/MonitorSwitch.dmg
 .DS_Store
