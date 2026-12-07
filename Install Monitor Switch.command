@@ -1,7 +1,7 @@
 #!/bin/bash
 # Monitor Switch — установка двойным кликом / double-click installer
 # Собирает приложение, ставит его в /Applications, запускает и
-# создаёт "Monitor Switch.dmg" рядом, чтобы можно было поделиться.
+# создаёт "MonitorSwitch.dmg" рядом, чтобы можно было поделиться.
 
 cd "$(dirname "$0")" || exit 1
 APP_NAME="Monitor Switch"
@@ -77,8 +77,8 @@ DMG_SRC="$BUILD/dmg"
 mkdir -p "$DMG_SRC"
 cp -R "$BUILD/$APP" "$DMG_SRC/"
 ln -s /Applications "$DMG_SRC/Applications"
-rm -f "$APP_NAME.dmg"
-hdiutil create -volname "$APP_NAME" -srcfolder "$DMG_SRC" -ov -format UDZO "$APP_NAME.dmg" >/dev/null
+rm -f MonitorSwitch.dmg
+hdiutil create -volname "$APP_NAME" -srcfolder "$DMG_SRC" -ov -format UDZO MonitorSwitch.dmg >/dev/null
 
 # 6. Установка / Install
 echo "→ Установка в /Applications…"
